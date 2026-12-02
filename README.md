@@ -3,14 +3,18 @@
 ## Project Overview
 
 This project aims to explore how historical market behavior and Machine Learning techniques can contribute to more accurate demand forecasting and better inventory management decisions.
+
 Using the Walmart Sales Forecast dataset, publicly available on Kaggle, the project investigates historical retail sales patterns to understand how past demand behavior can be used to anticipate future demand in a realistic business context.
+
 Starting with the application of an algorithm for sales forecasting, the resulting demand scenarios will serve as inputs for the generation of fictional products, applying inventory management and Sales and Operations Planning (S&OP) concepts, including replenishment strategies, reorder points, and minimum stock levels. 
+
 This approach will allow an investigation into how ML based sales forecast can influence operational decisions and support inventory management strategies.
 The main goal is to consolidate existing knowledge, develop new technical skills, and demonstrate the ability to approach real-world data challenges through an end-to-end practical project.
 
 ## Business Problem
 Inventory management decisions are inherently dependent on the ability to anticipate future demand. However, demand is not static: it is influenced by trends, seasonality, market behavior, and other factors that introduce variability and uncertainty into supply chain operations.
 This raises an important question: **How can historical market behavior help predict future demand, and how can these insights improve inventory management decisions?**
+
 This project investigates the application of Machine Learning algorithms to identify historical demand patterns and generate forecasts that better reflect market behavior. These forecasts can then serve as inputs for inventory planning decisions, supporting the definition of more appropriate minimum stock levels and reorder points while helping mitigate the risks of overstocking, stockouts, and inefficient replenishment decisions.
 
 ## Project Objectives
@@ -76,6 +80,5 @@ The project currently uses the following technologies and tools:
 - **Development Environment:** Jupyter Notebook
 - **Version Control:** Git and GitHub
 
-Machine Learning
 Machine Learning algorithms and libraries are yet to be defined.
 
